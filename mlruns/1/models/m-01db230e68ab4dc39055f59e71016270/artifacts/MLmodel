@@ -1,0 +1,70 @@
+artifact_path: /content/Actividad5/mlruns/1/models/m-01db230e68ab4dc39055f59e71016270/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.6.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-01db230e68ab4dc39055f59e71016270
+model_size_bytes: 28189
+model_uuid: m-01db230e68ab4dc39055f59e71016270
+prompts: null
+run_id: 2023176f5f704a8a9627d1553d1cd43c
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "duration", "required": true}, {"type": "double",
+    "name": "credit_amount", "required": true}, {"type": "double", "name": "installment_commitment",
+    "required": true}, {"type": "double", "name": "residence_since", "required": true},
+    {"type": "double", "name": "age", "required": true}, {"type": "double", "name":
+    "existing_credits", "required": true}, {"type": "double", "name": "num_dependents",
+    "required": true}, {"type": "long", "name": "expediente_incompleto", "required":
+    true}, {"type": "double", "name": "carga_mensual_est", "required": true}, {"type":
+    "long", "name": "checking_status_<0", "required": true}, {"type": "long", "name":
+    "checking_status_>=200", "required": true}, {"type": "long", "name": "checking_status_no
+    checking", "required": true}, {"type": "long", "name": "credit_history_critical/other
+    existing credit", "required": true}, {"type": "long", "name": "credit_history_delayed
+    previously", "required": true}, {"type": "long", "name": "credit_history_existing
+    paid", "required": true}, {"type": "long", "name": "credit_history_no credits/all
+    paid", "required": true}, {"type": "long", "name": "purpose_domestic appliance",
+    "required": true}, {"type": "long", "name": "purpose_education", "required": true},
+    {"type": "long", "name": "purpose_furniture/equipment", "required": true}, {"type":
+    "long", "name": "purpose_new car", "required": true}, {"type": "long", "name":
+    "purpose_other", "required": true}, {"type": "long", "name": "purpose_radio/tv",
+    "required": true}, {"type": "long", "name": "purpose_repairs", "required": true},
+    {"type": "long", "name": "purpose_retraining", "required": true}, {"type": "long",
+    "name": "purpose_used car", "required": true}, {"type": "long", "name": "savings_status_500<=X<1000",
+    "required": true}, {"type": "long", "name": "savings_status_<100", "required":
+    true}, {"type": "long", "name": "savings_status_>=1000", "required": true}, {"type":
+    "long", "name": "employment_4<=X<7", "required": true}, {"type": "long", "name":
+    "employment_<1", "required": true}, {"type": "long", "name": "employment_>=7",
+    "required": true}, {"type": "long", "name": "employment_unemployed", "required":
+    true}, {"type": "long", "name": "other_parties_guarantor", "required": true},
+    {"type": "long", "name": "other_parties_none", "required": true}, {"type": "long",
+    "name": "property_magnitude_life insurance", "required": true}, {"type": "long",
+    "name": "property_magnitude_real estate", "required": true}, {"type": "long",
+    "name": "other_payment_plans_none", "required": true}, {"type": "long", "name":
+    "other_payment_plans_stores", "required": true}, {"type": "long", "name": "housing_own",
+    "required": true}, {"type": "long", "name": "housing_rent", "required": true},
+    {"type": "long", "name": "job_skilled", "required": true}, {"type": "long", "name":
+    "job_unemp/unskilled non res", "required": true}, {"type": "long", "name": "job_unskilled
+    resident", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-04 01:15:30.696937'
